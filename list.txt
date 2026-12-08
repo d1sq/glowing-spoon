@@ -20,6 +20,7 @@ nightcoop.net
 wanikani.com
 wiki.theripper93.com
 zerogpt.com
+gemini.google.com
 eldensliders.com
 dotabuff.com
 hearthstonejson.com
