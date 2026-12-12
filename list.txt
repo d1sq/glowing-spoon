@@ -15,12 +15,16 @@ ciscobinary.open264.org
 greencloudvps.com
 steamstat.us
 fandom.com
+fandom.com
 ttvnw.net
 nightcoop.net
 wanikani.com
+static.wikia.nocookie.net
 gemini.google.com
+googleapis.com
 generativelanguage.googleapis.com
 aistudio.google.com
+flow.google.com
 aiplatform.googleapis.com
 accounts.google.com
 oauth2.googleapis.com
